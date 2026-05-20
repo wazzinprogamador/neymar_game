@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neymar Run — Copa do Mundo 2026</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+ 
+  <!-- ===== TELA DE INTRO ===== -->
+  <div id="intro-screen">
+    <div class="intro-bg-overlay"></div>
+    <div class="intro-content">
+      <div class="trophy-icon">🏆</div>
+      <h1 class="intro-title">NEYMAR<span>RUN</span></h1>
+      <p class="intro-subtitle">Copa do Mundo 2026 · USA · MEX · CAN</p>
+      <div class="intro-instructions">
+        <span class="key-badge">ESPAÇO</span> para pular &nbsp;·&nbsp; duplo pulo disponível
+      </div>
+      <button id="start-btn" class="btn-start">⚽ JOGAR AGORA</button>
+      <p class="intro-tip">Toque na tela no celular para pular</p>
+    </div>
+  </div>
+ 
+  <!-- ===== WRAPPER PRINCIPAL ===== -->
+  <div id="game-wrapper">
+ 
+    <!-- HUD SUPERIOR -->
+    <header id="hud">
+      <div class="hud-left">
+        <span class="hud-label">PONTUAÇÃO</span>
+        <span id="score-display">0</span>
+      </div>
+      <div class="hud-center">
+        <span class="brand-hud">⚽ NEYMAR RUN</span>
+      </div>
+      <div class="hud-right">
+        <span class="hud-label">RECORDE</span>
+        <span id="highscore-display">0</span>
+      </div>
+    </header>
+ 
+    <!-- CANVAS DO JOGO -->
+    <main id="game-container">
+      <canvas id="gameCanvas"></canvas>
+ 
+      <!-- OVERLAY DE GAME OVER -->
+      <div id="gameover-overlay" class="hidden">
+        <div class="go-card">
+          <div class="go-emoji">😤</div>
+          <h2 class="go-title">GAME OVER</h2>
+          <p class="go-score">Pontuação: <strong id="go-score-val">0</strong></p>
+          <p class="go-best">Recorde: <strong id="go-best-val">0</strong></p>
+          <button id="restart-btn" class="btn-restart">🔄 TENTAR DE NOVO</button>
+          <p class="go-hint">ou pressione <kbd>ESPAÇO</kbd></p>
+        </div>
+      </div>
+ 
+      <!-- MENSAGEM DE MUDANÇA DE CENÁRIO -->
+      <div id="scene-msg" class="hidden">🌙 MODO NOTURNO ATIVADO</div>
+    </main>
+ 
+    <!-- RODAPÉ DE CONTROLES -->
+    <footer id="controls-bar">
+      <div class="ctrl-item"><span class="key-sm">ESPAÇO</span> Pular / 2× Pulo</div>
+      <div class="ctrl-item mobile-hint">👆 Toque para pular</div>
+      <div class="ctrl-item"><span class="key-sm">↑ / W</span> Pular</div>
+    </footer>
+ 
+  </div><!-- /game-wrapper -->
+ 
+  <script src="js/script.js"></script>
+</body>
+</html>
